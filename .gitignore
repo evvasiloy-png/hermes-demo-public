@@ -1,0 +1,45 @@
+# ---------- секреты и локальные настройки ----------
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+config.local.*
+*credential*
+*_token*
+*.map.json
+
+# ---------- модели и большие файлы ----------
+*.onnx
+*.onnx_data
+*.safetensors
+*.bin
+*.zip
+*.7z
+*.msixbundle
+!demo/*.txt
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- редакторы и ОС ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- прочее ----------
+*.log
+tmp/
+scratch/
